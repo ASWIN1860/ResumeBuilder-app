@@ -1,0 +1,29 @@
+{
+  "resume": [
+    {
+      "id": "6681",
+      "personal details": {
+        "firstname": "abhishek",
+        "lastname": "A",
+        "location": "calicut",
+        "email": "abhishek32@gmail.com",
+        "phone": 9876543210,
+        "github": "http://github.com/abhishek",
+        "linkedIn": "http://linkedIn.com/abhishek",
+        "portfolio": "http://portfolio.com/abhishek"
+      },
+      "education": {
+        "course": "BCA",
+        "college": "University of calicut",
+        "university": "Calicut",
+        "passout out year": "2024"
+      },
+      "skills": [
+        "REACT.JS",
+        "EXPRESS",
+        "NODE.JS"
+      ],
+      "summary": "iam a good developer"
+    }
+  ]
+}
